@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explainable Movie Recommender</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎬 Explainable Movie Recommendation System</h1>
+            <p class="subtitle">Powered by AI with SHAP Explainability</p>
+        </header>
+
+        <!-- Feature Importance Section -->
+        <section class="feature-section">
+            <h2>🔍 Feature Selection & Importance</h2>
+            <p class="info-text">
+                Our AI model uses <strong>7 key features</strong> to predict movie ratings and generate recommendations. 
+                Feature importance shows which factors matter most in determining a movie's quality.
+            </p>
+            <div id="featureImportance" class="feature-importance"></div>
+        </section>
+
+        <!-- Recommendation Form -->
+        <section class="recommendation-section">
+            <h2>🎯 Get Personalized Recommendations</h2>
+            <div class="form-container">
+                <div class="form-group">
+                    <label for="genre">Genre:</label>
+                    <select id="genre">
+                        <option value="All">All Genres</option>
+                    </select>
+                </div>
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="yearMin">Year From:</label>
+                        <input type="number" id="yearMin" value="1990" min="1970" max="2025">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="yearMax">Year To:</label>
+                        <input type="number" id="yearMax" value="2025" min="1970" max="2025">
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="topN">Number of Recommendations:</label>
+                    <input type="number" id="topN" value="5" min="1" max="10">
+                </div>
+                
+                <button id="recommendBtn" class="btn-primary">Get Recommendations</button>
+            </div>
+        </section>
+
+        <!-- Results Section -->
+        <section id="resultsSection" class="results-section" style="display: none;">
+            <h2>✨ Recommended Movies</h2>
+            <div id="recommendations" class="recommendations-grid"></div>
+        </section>
+
+        <!-- Explanation Modal -->
+        <div id="explanationModal" class="modal">
+            <div class="modal-content">
+                <span class="close">&times;</span>
+                <h2 id="modalTitle"></h2>
+                <div id="modalBody"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>

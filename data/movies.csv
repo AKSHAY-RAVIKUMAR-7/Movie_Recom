@@ -1,0 +1,31 @@
+movie_id,title,genre,rating,year,director,duration,language,budget,popularity
+1,The Shawshank Redemption,Drama,9.3,1994,Frank Darabont,142,English,25,95
+2,The Dark Knight,Action,9.0,2008,Christopher Nolan,152,English,185,98
+3,Inception,Sci-Fi,8.8,2010,Christopher Nolan,148,English,160,92
+4,Pulp Fiction,Crime,8.9,1994,Quentin Tarantino,154,English,8,88
+5,Forrest Gump,Drama,8.8,1994,Robert Zemeckis,142,English,55,90
+6,The Matrix,Sci-Fi,8.7,1999,Wachowski,136,English,63,85
+7,Goodfellas,Crime,8.7,1990,Martin Scorsese,146,English,25,80
+8,Interstellar,Sci-Fi,8.6,2014,Christopher Nolan,169,English,165,87
+9,The Godfather,Crime,9.2,1972,Francis Ford Coppola,175,English,6,93
+10,Fight Club,Drama,8.8,1999,David Fincher,139,English,63,86
+11,The Lion King,Animation,8.5,1994,Roger Allers,88,English,45,89
+12,Avengers Endgame,Action,8.4,2019,Russo Brothers,181,English,356,94
+13,Toy Story,Animation,8.3,1995,John Lasseter,81,English,30,82
+14,Jurassic Park,Adventure,8.1,1993,Steven Spielberg,127,English,63,84
+15,Titanic,Romance,7.8,1997,James Cameron,194,English,200,91
+16,Avatar,Sci-Fi,7.8,2009,James Cameron,162,English,237,96
+17,The Silence of the Lambs,Thriller,8.6,1991,Jonathan Demme,118,English,19,78
+18,Saving Private Ryan,War,8.6,1998,Steven Spielberg,169,English,70,85
+19,Schindlers List,Drama,8.9,1993,Steven Spielberg,195,English,22,79
+20,The Prestige,Thriller,8.5,2006,Christopher Nolan,130,English,40,81
+21,Gladiator,Action,8.5,2000,Ridley Scott,155,English,103,88
+22,The Departed,Crime,8.5,2006,Martin Scorsese,151,English,90,83
+23,Whiplash,Drama,8.5,2014,Damien Chazelle,106,English,3,77
+24,The Social Network,Drama,7.7,2010,David Fincher,120,English,40,75
+25,Frozen,Animation,7.4,2013,Chris Buck,102,English,150,86
+26,Finding Nemo,Animation,8.1,2003,Andrew Stanton,100,English,94,85
+27,Joker,Drama,8.4,2019,Todd Phillips,122,English,55,89
+28,Parasite,Thriller,8.6,2019,Bong Joon Ho,132,Korean,11,81
+29,1917,War,8.3,2019,Sam Mendes,119,English,95,83
+30,Dunkirk,War,7.8,2017,Christopher Nolan,106,English,100,80
